@@ -1,187 +1,264 @@
-<html>
-    <head>
-        <title>Home</title>
-        <link rel="icon"type="images/png" href="images/icon.png">
-        <link rel="stylesheet" href="./css/bootstrap.css">
-        <link rel="stylesheet" href="./css/style.css">
-        <script src="./js/bootstrap.bundle.js"></script>
-    </head>
-    <body>
-        <div class="container">
-          <header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom">
-            <a href="/" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
-              <span class="title">Anime World</span>
-            </a>      
-            <ul class="nav nav-pills">
-                <li class="nav-item"><a href="#" class="nav-link active" aria-current="page">Home</a></li>
-                <li class="nav-item"><a href="https://github.com/ACM-Amrita-Amritapuri/Anime-World/graphs/contributors" class="nav-link">Contributors</a></li>
-                <li class="nav-item"><a href="https://aseam.acm.org" id = "ACM" class="nav-link" aria-current="page">About ACM</a></li>
-                <li class="nav-item"><button id="dark-mode-toggle" onclick="toggleDarkMode()">dark mode</button></li>
-            </ul>
-            <input type="text" id="searchInput" placeholder="Search by Name">
-          </header>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Anime World</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Anime World</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="contributors.html">Contributors</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="https://aseam.acm.org/" target="_blank">About ACM</a>
+          </li>
+        </ul>
+
+        <button id="dark-mode-toggle" type="button">Dark Mode</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <h1 class="title">Anime World</h1>
+    <p class="subtitle">
+      Search through anime character cards and learn more about popular characters.
+    </p>
+
+    <input type="text" id="searchInput" class="form-control" placeholder="Search anime characters..."
+      aria-label="Search anime characters" />
+  </header>
+
+  <main class="container">
+    <section id="cards-container" class="cards-container">
+      <div id="c" class="card anime-card">
+        <h3 class="card-header">
+          Shin Wolford
+          <img id="ch-img"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkgtCKBMIsoXXWoee0JM2vP52M74P5XRxgNA&s"
+            alt="Shin Wolford" />
+        </h3>
+
+        <div class="card-body">
+          Shin Wolford is the main character of Kenja no Mago. After dying in a car
+          accident, he was reincarnated into an unknown world carrying with him a
+          vague memory of his past life in Japan. He is the leader of Ultimate Magic
+          Research Society and ranks 1st in the first year S-Class.
         </div>
-        <div class="container"><div class="row">
 
+        <p class="card-footer">Author: Wiki</p>
+      </div>
 
+      <div id="c" class="card anime-card">
+        <h3 class="card-header">
+          Laxus Dreyar
+          <img id="ch-img"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvuZZ3kBt7Q9OQyr6VzKe9pgA6a_BFo32reA&s"
+            alt="Laxus Dreyar" />
+        </h3>
 
-
-          <div id="c" class="card" >
-            <h3 class="card-header">
-              Shin Wolford
-              <img
-                id  = "ch-img"
-                src = "https://pm1.aminoapps.com/7377/dcd182cb46ede61b1a3fb2a7dcbae91fbe9018c6r1-900-900v2_00.jpg"
-              >
-            </h3>
-            <div class="card-body">
-              Shin Wolford is the main character of Kenja no Mago. After dying in a car accident. He was reincarnated into an unknown world carrying with him a vague memory of his past life in Japan. He is the leader of Ultimate Magic Research Society and ranks 1st in the first year S-Class.
-            </div>
-            <p class="card-footer">Author: Wiki</p>
-          </div>      
-
-          <div id="c" class="card" >
-            <h3 class="card-header">
-              Laxus Dreyar
-              <img
-                id  = "ch-img"
-                src = "https://cdn.myanimelist.net/images/characters/15/294797.jpg"
-              >
-            </h3>
-            <div class="card-body">
-              Laxus Dreyar is the 23-year-old S-Class mage of Fairy Tail guild. He is the grandson of Fairy Tail's master, Makarov Dreyar, and son of Ivan Dreyar. Laxus is a master of Lightning magic. It allows him to produce, control and manipulate lightning and electricity at his will.
-            </div>
-            <p class="card-footer">Author: myanimelist</p>
-          </div>      
-
-          <div id="c" class="card" >
-            <h3 class="card-header">
-              Cid Kagenō
-              <img id  = "ch-img"
-                src = "https://i.pinimg.com/736x/c9/50/f9/c950f9cd3be69d3430bda0d9b8d3c50b.jpg"
-              >
-            </h3>
-            <div class="card-body">
-              Cid Kagenō, formerly Minoru Kagenō, is the titular antihero and main protagonist of The Eminence in Shadow series. He is the leader of the secret organization Shadow Garden under the moniker Shadow, which he founded to live out his chūnibyō fantasies, unaware that his imaginary enemies actually exist.
-            </div>
-            <p class="card-footer">Author: Fandom</p>
-          </div>
-
-          <div id="c" class="card" >
-            <h3 class="card-header">
-              Fuyumi Irisu
-              <img id  = "ch-img"
-                src = "https://i.pinimg.com/564x/88/53/2e/88532e12cf39d0526894c8ef8129cfb7.jpg"
-              >
-            </h3>
-            <div class="card-body">
-              Fuyumi Irisu (入須 冬実 Irisu Fuyumi) is a secondary character of Hyouka. She is a second-year student of the Kamiyama High School and director of an independent film produced by Class 2-F. She is quite famous in school - her family runs the city hospital in Kamiyama. Many students call her "The Empress".
-            </div>
-            <p class="card-footer">Author: Fandom</p>
-          </div>
-          
-          <div id="c" class="card" >
-            <h3 class="card-header">
-              Natsu Dragneel
-              <img id  = "ch-img"
-                src = "https://cdn.myanimelist.net/images/characters/15/105542.jpg"
-              >
-            </h3>
-            <div class="card-body">
-              Natsu Dragneel is the main male protagonist of the series and a member of the Fairy Tail Guild. He is frequently partnered with fellow Fairy Tail members Happy, Lucy Heartfilia, Gray Fullbuster, and Erza Scarlet. He is commonly known to the public as a powerful mage called "The Salamander." But this title has started to fade as the series progresses.
-            </div>
-            <p class="card-footer">Author: myanimelist</p>
-          </div>  
-
-            <div id="c" class="card" >
-            <h3 class="card-header">
-              Cmdr. Erwin Smith
-              <img id  = "ch-img"
-                src = "https://res.cloudinary.com/dcydcwulw/image/upload/c_scale,w_248,h_248,dpr_1.25/f_auto,q_auto/v1685904658/Erwin-PFP-1.jpg?_i=AA"
-              >
-            </h3>
-            <div class="card-body">
-              Commander Erwin Smith, a pivotal supporting protagonist in Attack on Titan, is a serious and calculating man. He blends eloquent speech with brilliance and ruthlessness, all in his quest for truth, while caring deeply for his comrades and making heavy sacrifices.
-            </div>
-            <p class="card-footer">Author: Govind S Nair</p> 
-          </div>
-
-          <div id="c" class="card" >
-            <h3 class="card-header">
-              Doraemon
-              <img id  = "ch-img"
-                src = "https://static.vecteezy.com/system/resources/previews/022/036/297/original/doraemon-cartoon-japanese-free-vector.jpg"
-              >
-            </h3>
-            <div class="card-body">
-              Doraemon is a fictional character in a Japanese manga and anime series. The series is about a robotic cat named Doraemon who travels back in time from the 22nd century to help a young boy named Nobita improve his life. 
-            </div>
-            <p class="card-footer">Author: Adithya S Nair</p> 
-          </div>
-
-          <div id="c" class="card" >
-            <h3 class="card-header">
-              Nobita
-              <img id="ch-img"
-                src="https://i.pinimg.com/originals/bf/eb/a8/bfeba832a872fef7b0426e3c314041d9.png"
-              >
-            </h3>
-            <div class="card-body">
-              Nobita is one of the main characters in the Doraemon series. He is a young boy who often faces various challenges and relies on Doraemon's gadgets for help.
-            </div>
-            <p class="card-footer">Author: Adithya S Nair</p>
-          </div>
-          
-          <div id="c" class="card" >
-            <h3 class="card-header">
-              Shizuka
-              <img id="ch-img"
-                src="https://w0.peakpx.com/wallpaper/686/520/HD-wallpaper-shizuka-girl-anime.jpg"
-              >
-            </h3>
-            <div class="card-body">
-              Shizuka is another character in Doraemon's family. She is Nobita's classmate and a kind, intelligent, and friendly girl.
-            </div>
-            <p class="card-footer">Author: Adithya S Nair</p>
-          </div>
-          
-          <div id="c" class="card" >
-            <h3 class="card-header">
-              Gian
-              <img id="ch-img"
-                src="https://i.pinimg.com/550x/43/5c/b8/435cb8615c1e01bef5d958f7a5ca38d9.jpg"
-              >
-            </h3>
-            <div class="card-body">
-              Gian, also known as Takeshi Goda, is another character in Doraemon's family. He is a classmate of Nobita and is known for his tough and aggressive personality.
-            </div>
-            <p class="card-footer">Author: Adithya S Nair</p>
-          </div>
-
-            <div id="c" class="card" >
-            <h3 class="card-header">
-              Hinata Hyuga
-              <img id  = "ch-img"
-                src = "https://w0.peakpx.com/wallpaper/457/652/HD-wallpaper-hinata-naruto.jpg"
-              >
-            </h3>
-            <div class="card-body">
-              Hinata Hyuga is a fictional character in the anime and manga Naruto, 
-              created by Masashi Kishimoto. Hinata is a kunoichi and the former heiress of the Hyūga clan from the fictional village of Konohagakure. She is also a member of Team 8, which consists of herself, Kiba Inuzuka with his ninja dog — Akamaru, Shino Aburame, and team leader Kurenai Yuhi. 
-            </div>
-            <p class="card-footer">Author: DR34M14</p>
-          </div>
-
-        <!-- Paste just before this line -->
-        </div></div>
-        <footer>
-          <div class="row text-center mt-5">
-            <div class="col-lg-12">
-                <p>© 2023 ACM Student Chapter Amritapuri</p>
-            </div>
+        <div class="card-body">
+          Laxus Dreyar is the 23-year-old S-Class mage of the Fairy Tail guild. He
+          is the grandson of Fairy Tail's master, Makarov Dreyar, and son of Ivan
+          Dreyar. Laxus is a master of Lightning magic. It allows him to produce,
+          control, and manipulate lightning and electricity at his will.
         </div>
-        </footer>
-        <script src="./js/search.js"></script>
-        <script src="./js/dark-mode.js"></script>
-    </body>
+
+        <p class="card-footer">Author: myanimelist</p>
+      </div>
+
+      <div id="c" class="card anime-card">
+        <h3 class="card-header">
+          Cid Kagenō
+          <img id="ch-img"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYH95b3NdD9yTXI_aylWmYt0OllzviLCkOsA&s"
+            alt="Cid Kagenō" />
+        </h3>
+
+        <div class="card-body">
+          Cid Kagenō, formerly Minoru Kagenō, is the titular antihero and main
+          protagonist of The Eminence in Shadow series. He is the leader of the
+          secret organization Shadow Garden under the moniker Shadow, which he
+          founded to live out his chūnibyō fantasies.
+        </div>
+
+        <p class="card-footer">Author: Fandom</p>
+      </div>
+
+      <div id="c" class="card anime-card">
+        <h3 class="card-header">
+          Fuyumi Irisu
+          <img id="ch-img"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAY5K21glL98HP6ZpHEkSygrPE6zJxjed4ew&s"
+            alt="Fuyumi Irisu" />
+        </h3>
+
+        <div class="card-body">
+          Fuyumi Irisu is a secondary character of Hyouka. She is a second-year
+          student of Kamiyama High School and the director of an independent film
+          produced by Class 2-F. She is known by many students as "The Empress."
+        </div>
+
+        <p class="card-footer">Author: Fandom</p>
+      </div>
+
+      <div id="c" class="card anime-card">
+        <h3 class="card-header">
+          Natsu Dragneel
+          <img id="ch-img"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcAsay4zdazz_x171ZWHYh8jF26T6QitXeyA&s"
+            alt="Natsu Dragneel" />
+        </h3>
+
+        <div class="card-body">
+          Natsu Dragneel is the main male protagonist of Fairy Tail and a member of
+          the Fairy Tail Guild. He is frequently partnered with Happy, Lucy
+          Heartfilia, Gray Fullbuster, and Erza Scarlet. He is commonly known as
+          "The Salamander."
+        </div>
+
+        <p class="card-footer">Author: myanimelist</p>
+      </div>
+
+      <div id="c" class="card anime-card">
+        <h3 class="card-header">
+          Cmdr. Erwin Smith
+          <img id="ch-img"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6V3nEwTO5rbm8v8hoZ0QjcTrV4uxQIDs7SQ&s"
+            alt="Erwin Smith" />
+        </h3>
+
+        <div class="card-body">
+          Commander Erwin Smith is a pivotal supporting character in Attack on
+          Titan. He is serious, calculating, intelligent, and willing to make hard
+          choices in his mission to discover the truth and protect humanity.
+        </div>
+
+        <p class="card-footer">Author: Govind S Nair</p>
+      </div>
+
+      <div id="c" class="card anime-card">
+        <h3 class="card-header">
+          Doraemon
+          <img id="ch-img"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWad1JVQZdtJMH_HNtyZ4TjR6b6cHUqQPung&s"
+            alt="Doraemon" />
+        </h3>
+
+        <div class="card-body">
+          Doraemon is a robotic cat from the 22nd century who travels back in time
+          to help a young boy named Nobita improve his life. He uses futuristic
+          gadgets from his pocket to solve problems.
+        </div>
+
+        <p class="card-footer">Author: Adithya S Nair</p>
+      </div>
+
+      <div id="c" class="card anime-card">
+        <h3 class="card-header">
+          Nobita
+          <img id="ch-img"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdUaBDRIcwBnGDS8PV6jmjnWCzY4YN4e3exQ&s"
+            alt="Nobita" />
+        </h3>
+
+        <div class="card-body">
+          Nobita is one of the main characters in the Doraemon series. He is a
+          young boy who often faces problems at school and in life, usually relying
+          on Doraemon's gadgets for help.
+        </div>
+
+        <p class="card-footer">Author: Adithya S Nair</p>
+      </div>
+
+      <div id="c" class="card anime-card">
+        <h3 class="card-header">
+          Shizuka
+          <img id="ch-img"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDyRSmCn0GoXIv_MWiZNBm8FaWjtApA57A5Q&s"
+            alt="Shizuka" />
+        </h3>
+
+        <div class="card-body">
+          Shizuka is Nobita's classmate and friend in the Doraemon series. She is
+          known for being kind, intelligent, friendly, and supportive.
+        </div>
+
+        <p class="card-footer">Author: Adithya S Nair</p>
+      </div>
+
+      <div id="c" class="card anime-card">
+        <h3 class="card-header">
+          Gian
+          <img id="ch-img"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS05FQ1F3s5Su7w0WH-4qfzmBhZk4Aw2Ee92g&s" alt="Gian" />
+        </h3>
+
+        <div class="card-body">
+          Gian, also known as Takeshi Goda, is one of Nobita's classmates in the
+          Doraemon series. He is known for his tough attitude, strong personality,
+          and loud singing.
+        </div>
+
+        <p class="card-footer">Author: Adithya S Nair</p>
+      </div>
+
+      <div id="c" class="card anime-card">
+        <h3 class="card-header">
+          Hinata Hyuga
+          <img id="ch-img"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX0X6wZpSZQuCm3-2ctoL5Ah9nKFnH1UD1OQ&s"
+            alt="Hinata Hyuga" />
+        </h3>
+
+        <div class="card-body">
+          Hinata Hyuga is a character from Naruto. She is a kunoichi and former
+          heiress of the Hyūga clan from Konohagakure. She is also a member of
+          Team 8 with Kiba Inuzuka, Shino Aburame, and Kurenai Yuhi.
+        </div>
+
+        <p class="card-footer">Author: DR34M14</p>
+      </div>
+
+      <!-- Paste just before this line -->
+    </section>
+
+    <p id="no-results-message" class="no-results-message">
+      No characters found. Try searching for another anime character.
+    </p>
+  </main>
+
+  <footer class="footer">
+    <p>© 2023 ACM Student Chapter Amritapuri</p>
+  </footer>
+
+  <script src="js/search.js"></script>
+  <script src="js/dark-mode.js"></script>
+
+</body>
+
 </html>
